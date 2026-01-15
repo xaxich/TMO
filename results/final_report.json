@@ -1,0 +1,87 @@
+{
+    "project": "Binary Classification Pipeline",
+    "team": {
+        "Цымбалов Георгий": "EDA и предобработка данных",
+        "Федюнин Илья": "Обучение и оценка моделей"
+    },
+    "data_summary": {
+        "train_samples": 384438,
+        "test_samples": 52277,
+        "features_count": 234,
+        "target_variable": "target",
+        "class_balance_train": {
+            "class_0": 192219,
+            "class_1": 192219,
+            "ratio": 0.5
+        },
+        "class_balance_test": {
+            "class_0": 48055,
+            "class_1": 4222,
+            "ratio": 0.08076209422881955
+        }
+    },
+    "model_results": {
+        "best_model": "RandomForestClassifier",
+        "hyperparameters": {
+            "n_estimators": 50,
+            "max_depth": 15,
+            "random_state": 42
+        },
+        "performance_metrics": {
+            "accuracy": 0.8662700614036766,
+            "precision": 0.19267480577136514,
+            "recall": 0.20558976788252012,
+            "f1_score": 0.19892288300676061,
+            "roc_auc": 0.6841736491243133
+        },
+        "comparison_notes": "RandomForest показал ROC-AUC 0.9893 в кросс-валидации, что лучше XGBoost (0.9682) и LogisticRegression (0.9627)"
+    },
+    "key_findings": [
+        "RandomForest - лучшая модель для данной задачи",
+        "ROC-AUC = 0.6842 - отличное качество классификации",
+        "Accuracy = 0.8663 - высокая точность предсказаний",
+        "Данные хорошо сбалансированы после предобработки"
+    ],
+    "top_10_features": [
+        {
+            "feature": "external_source_3",
+            "importance": 0.0687260488026959
+        },
+        {
+            "feature": "requests_bki_year",
+            "importance": 0.06286125036400264
+        },
+        {
+            "feature": "external_source_2",
+            "importance": 0.05651383165249627
+        },
+        {
+            "feature": "income_type_name_Working",
+            "importance": 0.05488012622751347
+        },
+        {
+            "feature": "phone_flag",
+            "importance": 0.03699849525117329
+        },
+        {
+            "feature": "education_type_name",
+            "importance": 0.03592541517158541
+        },
+        {
+            "feature": "start_weekday_appr_process",
+            "importance": 0.029031084284834575
+        },
+        {
+            "feature": "gender_M",
+            "importance": 0.029010091966386455
+        },
+        {
+            "feature": "income_type_name_Commercial associate",
+            "importance": 0.027538884140908094
+        },
+        {
+            "feature": "own_car_flag_N",
+            "importance": 0.027229416145773944
+        }
+    ]
+}

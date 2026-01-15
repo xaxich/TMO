@@ -1,0 +1,16 @@
+ОТЧЕТ ПО ПРОЕКТУ БИНАРНОЙ КЛАССИФИКАЦИИ
+==================================================
+
+Лучшая модель: RandomForest
+ROC-AUC: 0.6842
+Accuracy: 0.8663
+Precision: 0.1927
+Recall: 0.2056
+F1-Score: 0.1989
+
+Топ-5 самых важных признаков:
+32. external_source_3: 0.0687
+106. requests_bki_year: 0.0629
+31. external_source_2: 0.0565
+130. income_type_name_Working: 0.0549
+17. phone_flag: 0.0370
